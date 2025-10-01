@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "lib": ["dom", "ESNext"],
+    "types": ["react"],
+    "module": "esnext",
+    "target": "es2017",
+    "strict": true,   
+    "baseUrl": "./src",
+    "paths": {
+      "@user/*": ["user/*"],
+      "@auth/*": ["auth/*"]
+    },
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}
